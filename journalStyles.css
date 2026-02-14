@@ -1,0 +1,220 @@
+body {
+    background: #F5AFAF;
+    min-height: 100vh;
+    padding: 20px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    max-width: 1000px;
+}
+
+.header {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-weight: 700;
+    font-size: 3rem;
+}
+
+.header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    margin-bottom: 30px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-header {
+    background: #FFCDC9;
+    color: white;
+    border-radius: 15px 15px 0 0 !important;
+    padding: 20px;
+    font-weight: 600;
+    font-size: 1.3rem;
+}
+
+label {
+    font-weight: 600;
+    color: black;
+}
+
+.journal-entry {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.journal-entry:hover {
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    transform: translateX(5px);
+}
+
+.journal-entry h4 {
+    color: var(--dark-color);
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.journal-entry .entry-date {
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.journal-entry .entry-content {
+    color: #495057;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+
+.btn-custom {
+    background: #FD7979;
+    color: white;
+    border-radius: 25px;
+    padding: 10px 25px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+    background: #FD7979;
+    color: white;
+    transform: scale(1.05);
+}
+
+.btn-primary-custom {
+    background: #FD7979;
+    border: none;
+    color: white;
+}
+
+
+.btn-primary-custom:hover {
+    background: #FD7979;
+    transform: scale(1.05);
+    color: white;
+}
+
+
+.btn-cancel {
+    background-color: #FDACAC;
+    color: white;
+    border: none;
+}
+
+.btn-cancel:hover {
+    background-color: #FDACAC; 
+    color: white;
+    transform: scale(1.05);
+}
+
+.btn-edit {
+    background-color: #FDACAC;
+    color: white;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-edit:hover {
+    background-color: #FDACAC;
+    color: white;
+    transform: scale(1.05);
+}
+
+.btn-delete {
+    background-color: #FD7979;
+    color: white;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-delete:hover {
+    background-color: #FD7979;
+    color: white;
+    transform: scale(1.05);
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(74, 144, 226, 0.25);
+}
+
+.modal-content {
+    border-radius: 15px;
+    border: none;
+    overflow: hidden;
+}
+
+.modal-header {
+    border-radius: 15px 15px 0 0 !important;
+    background: #FDACAC;
+    color: white;
+}
+
+
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #6c757d;
+}
+
+.empty-state i {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    opacity: 0.5;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.badge{
+    background: #FA6868;
+    font-size: 0.75rem;
+    padding: 4px 8px;
+    cursor: help;
+}
+
+
+.entry-date {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+@media (max-width: 576px) {
+    .header h1 {
+        font-size: 2rem;
+    }
+            
+    .action-buttons {
+        flex-direction: column;
+    }
+            
+    .action-buttons button {
+        width: 100%;
+    }
+}
